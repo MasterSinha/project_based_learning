@@ -1,3 +1,4 @@
+import utils.transport
 import utils.session
 from processing.check import check_and_install_module as cim
 cim()    #Tests for presence of required libraries, need to keep this and the beginning to avoid any errors.
